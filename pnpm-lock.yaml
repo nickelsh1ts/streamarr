@@ -256,7 +256,7 @@ importers:
         version: 1.19.0(supports-color@5.5.0)
       formik:
         specifier: ^2.4.9
-        version: 2.4.9(@types/react@19.3.0)(react@19.3.1)
+        version: 2.4.9(@types/react@19.3.3)(react@19.3.1)
       http-proxy-agent:
         specifier: ^9.0.0
         version: 9.1.0(supports-color@5.5.0)
@@ -337,22 +337,22 @@ importers:
         version: 19.3.1(react@19.3.1)
       react-hot-toast:
         specifier: ^2.6.0
-        version: 2.6.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 2.6.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-intl:
         specifier: ^12.0.0
-        version: 12.1.6(@types/react@19.3.0)(react@19.3.1)
+        version: 12.1.6(@types/react@19.3.3)(react@19.3.1)
       react-markdown:
         specifier: ^10.1.0
-        version: 10.1.0(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0)
+        version: 10.1.0(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0)
       react-popper-tooltip:
         specifier: ^4.4.2
         version: 4.4.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react-select:
         specifier: ^5.10.2
-        version: 5.10.2(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@5.5.0)
+        version: 5.10.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@5.5.0)
       react-spring:
         specifier: ^10.0.3
-        version: 10.0.4(@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)(three@0.187.0))(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react-konva@19.3.2(@types/react@19.3.0)(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0))(react-zdog@1.2.2)(react@19.3.1)(three@0.187.0)(zdog@1.1.3)
+        version: 10.0.4(@react-three/fiber@9.8.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)(three@0.187.0))(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react-konva@19.3.2(@types/react@19.3.3)(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0))(react-zdog@1.2.2)(react@19.3.1)(three@0.187.0)(zdog@1.1.3)
       react-use-clipboard:
         specifier: 1.0.9
         version: 1.0.9(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -479,13 +479,13 @@ importers:
         version: 1.5.6
       '@types/react':
         specifier: ^19.2.14
-        version: 19.3.0
+        version: 19.3.3
       '@types/react-big-calendar':
         specifier: ^1.16.3
         version: 1.16.3
       '@types/react-dom':
         specifier: ^19.2.3
-        version: 19.3.0(@types/react@19.3.0)
+        version: 19.3.0(@types/react@19.3.3)
       '@types/secure-random-password':
         specifier: ^0.2.3
         version: 0.2.3
@@ -3014,8 +3014,8 @@ packages:
     peerDependencies:
       '@types/react': '*'
 
-  '@types/react@19.3.0':
-    resolution: {integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==}
+  '@types/react@19.3.3':
+    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
 
   '@types/secure-random-password@0.2.3':
     resolution: {integrity: sha512-xTNP0ia98PBlRC592TTAGS+gTqQxjY/DYMf/CdlM5OtSbBrqO1gHTMOY+Myahu9x+QsKPwFIOQbH9YbgZdVmwg==}
@@ -9687,7 +9687,7 @@ snapshots:
 
   '@emotion/memoize@0.9.0': {}
 
-  '@emotion/react@11.14.0(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0)':
+  '@emotion/react@11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0)':
     dependencies:
       '@babel/runtime': 7.29.13
       '@emotion/babel-plugin': 11.13.5(supports-color@5.5.0)
@@ -9699,7 +9699,7 @@ snapshots:
       hoist-non-react-statics: 3.3.2
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
     transitivePeerDependencies:
       - supports-color
 
@@ -10446,14 +10446,14 @@ snapshots:
 
   '@react-native/normalize-colors@0.88.1': {}
 
-  '@react-native/virtualized-lists@0.88.1(@types/react@19.3.0)(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)':
+  '@react-native/virtualized-lists@0.88.1(@types/react@19.3.3)(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)':
     dependencies:
       invariant: 2.2.4
       nullthrows: 1.1.1
       react: 19.3.1
-      react-native: 0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0)
+      react-native: 0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0)
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
   '@react-spring/animated@10.1.2(react@19.3.1)':
     dependencies:
@@ -10468,7 +10468,7 @@ snapshots:
       '@react-spring/types': 10.1.2
       react: 19.3.1
 
-  '@react-spring/konva@10.1.2(konva@10.9.1)(react-konva@19.3.2(@types/react@19.3.0)(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
+  '@react-spring/konva@10.1.2(konva@10.9.1)(react-konva@19.3.2(@types/react@19.3.3)(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@react-spring/animated': 10.1.2(react@19.3.1)
       '@react-spring/core': 10.1.2(react@19.3.1)
@@ -10476,16 +10476,16 @@ snapshots:
       '@react-spring/types': 10.1.2
       konva: 10.9.1
       react: 19.3.1
-      react-konva: 19.3.2(@types/react@19.3.0)(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+      react-konva: 19.3.2(@types/react@19.3.3)(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
 
-  '@react-spring/native@10.1.2(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)':
+  '@react-spring/native@10.1.2(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)':
     dependencies:
       '@react-spring/animated': 10.1.2(react@19.3.1)
       '@react-spring/core': 10.1.2(react@19.3.1)
       '@react-spring/shared': 10.1.2(react@19.3.1)
       '@react-spring/types': 10.1.2
       react: 19.3.1
-      react-native: 0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0)
+      react-native: 0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0)
 
   '@react-spring/rafz@10.1.2': {}
 
@@ -10495,13 +10495,13 @@ snapshots:
       '@react-spring/types': 10.1.2
       react: 19.3.1
 
-  '@react-spring/three@10.1.2(@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)(three@0.187.0))(react@19.3.1)(three@0.187.0)':
+  '@react-spring/three@10.1.2(@react-three/fiber@9.8.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)(three@0.187.0))(react@19.3.1)(three@0.187.0)':
     dependencies:
       '@react-spring/animated': 10.1.2(react@19.3.1)
       '@react-spring/core': 10.1.2(react@19.3.1)
       '@react-spring/shared': 10.1.2(react@19.3.1)
       '@react-spring/types': 10.1.2
-      '@react-three/fiber': 9.8.2(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)(three@0.187.0)
+      '@react-three/fiber': 9.8.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)(three@0.187.0)
       react: 19.3.1
       three: 0.187.0
 
@@ -10528,23 +10528,23 @@ snapshots:
       react-zdog: 1.2.2
       zdog: 1.1.3
 
-  '@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)(three@0.187.0)':
+  '@react-three/fiber@9.8.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)(three@0.187.0)':
     dependencies:
       '@babel/runtime': 7.29.13
       '@types/webxr': 0.5.24
       base64-js: 1.5.1
       buffer: 6.0.3
-      its-fine: 2.1.1(@types/react@19.3.0)(react@19.3.1)
+      its-fine: 2.1.1(@types/react@19.3.3)(react@19.3.1)
       react: 19.3.1
       react-use-measure: 2.1.7(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       scheduler: 0.28.0
       suspend-react: 0.1.3(react@19.3.1)
       three: 0.187.0
       use-sync-external-store: 1.7.0(react@19.3.1)
-      zustand: 5.1.0(@types/react@19.3.0)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
+      zustand: 5.1.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1))
     optionalDependencies:
       react-dom: 19.3.1(react@19.3.1)
-      react-native: 0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0)
+      react-native: 0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0)
     transitivePeerDependencies:
       - '@types/react'
       - immer
@@ -10960,9 +10960,9 @@ snapshots:
     dependencies:
       '@types/unist': 3.0.3
 
-  '@types/hoist-non-react-statics@3.3.7(@types/react@19.3.0)':
+  '@types/hoist-non-react-statics@3.3.7(@types/react@19.3.3)':
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
       hoist-non-react-statics: 3.3.2
 
   '@types/html-to-text@9.0.4': {}
@@ -11037,25 +11037,25 @@ snapshots:
     dependencies:
       '@types/date-arithmetic': 4.1.4
       '@types/prop-types': 15.7.15
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@types/react-dom@19.3.0(@types/react@19.3.0)':
+  '@types/react-dom@19.3.0(@types/react@19.3.3)':
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@types/react-reconciler@0.28.9(@types/react@19.3.0)':
+  '@types/react-reconciler@0.28.9(@types/react@19.3.3)':
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@types/react-reconciler@0.34.0(@types/react@19.3.0)':
+  '@types/react-reconciler@0.34.0(@types/react@19.3.3)':
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@types/react-transition-group@4.4.12(@types/react@19.3.0)':
+  '@types/react-transition-group@4.4.12(@types/react@19.3.3)':
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@types/react@19.3.0':
+  '@types/react@19.3.3':
     dependencies:
       csstype: 3.2.3
 
@@ -13288,9 +13288,9 @@ snapshots:
       hasown: 2.0.4
       mime-types: 2.1.35
 
-  formik@2.4.9(@types/react@19.3.0)(react@19.3.1):
+  formik@2.4.9(@types/react@19.3.3)(react@19.3.1):
     dependencies:
-      '@types/hoist-non-react-statics': 3.3.7(@types/react@19.3.0)
+      '@types/hoist-non-react-statics': 3.3.7(@types/react@19.3.3)
       deepmerge: 2.2.1
       hoist-non-react-statics: 3.3.2
       lodash: 4.18.1
@@ -14052,9 +14052,9 @@ snapshots:
       has-symbols: 1.1.0
       set-function-name: 2.0.2
 
-  its-fine@2.1.1(@types/react@19.3.0)(react@19.3.1):
+  its-fine@2.1.1(@types/react@19.3.3)(react@19.3.1):
     dependencies:
-      '@types/react-reconciler': 0.28.9(@types/react@19.3.0)
+      '@types/react-reconciler': 0.28.9(@types/react@19.3.3)
       react: 19.3.1
     transitivePeerDependencies:
       - '@types/react'
@@ -15691,21 +15691,21 @@ snapshots:
 
   react-fast-compare@3.2.2: {}
 
-  react-hot-toast@2.6.1(@types/react-dom@19.3.0(@types/react@19.3.0))(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-hot-toast@2.6.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       csstype: 3.2.3
       goober: 2.1.19(csstype@3.2.3)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     optionalDependencies:
-      '@types/react': 19.3.0
-      '@types/react-dom': 19.3.0(@types/react@19.3.0)
+      '@types/react': 19.3.3
+      '@types/react-dom': 19.3.0(@types/react@19.3.3)
 
-  react-intl@12.1.6(@types/react@19.3.0)(react@19.3.1):
+  react-intl@12.1.6(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       '@formatjs/icu-messageformat-parser': 3.5.22
       '@formatjs/intl': 6.1.4
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
       intl-messageformat: 12.1.4
       react: 19.3.1
 
@@ -15713,10 +15713,10 @@ snapshots:
 
   react-is@18.3.1: {}
 
-  react-konva@19.3.2(@types/react@19.3.0)(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-konva@19.3.2(@types/react@19.3.3)(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
-      '@types/react-reconciler': 0.34.0(@types/react@19.3.0)
-      its-fine: 2.1.1(@types/react@19.3.0)(react@19.3.1)
+      '@types/react-reconciler': 0.34.0(@types/react@19.3.3)
+      its-fine: 2.1.1(@types/react@19.3.3)(react@19.3.1)
       konva: 10.9.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -15727,11 +15727,11 @@ snapshots:
 
   react-lifecycles-compat@3.0.4: {}
 
-  react-markdown@10.1.0(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0):
+  react-markdown@10.1.0(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0):
     dependencies:
       '@types/hast': 3.0.5
       '@types/mdast': 4.0.4
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
       devlop: 1.1.0
       hast-util-to-jsx-runtime: 2.3.7(supports-color@5.5.0)
       html-url-attributes: 3.0.1
@@ -15745,14 +15745,14 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0):
+  react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0):
     dependencies:
       '@react-native/asset-utils': 0.88.1
       '@react-native/codegen': 0.88.1(@babel/core@7.29.13(supports-color@5.5.0))
       '@react-native/community-cli-plugin': 0.88.1(supports-color@5.5.0)
       '@react-native/gradle-plugin': 0.88.1
       '@react-native/normalize-colors': 0.88.1
-      '@react-native/virtualized-lists': 0.88.1(@types/react@19.3.0)(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)
+      '@react-native/virtualized-lists': 0.88.1(@types/react@19.3.3)(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)
       anser: 1.4.10
       ansi-regex: 5.0.1
       base64-js: 1.5.1
@@ -15778,7 +15778,7 @@ snapshots:
       ws: 7.5.13
       yargs: 17.7.3
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
     transitivePeerDependencies:
       - '@babel/core'
       - '@react-native-community/cli'
@@ -15823,29 +15823,29 @@ snapshots:
 
   react-refresh@0.14.2: {}
 
-  react-select@5.10.2(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@5.5.0):
+  react-select@5.10.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(supports-color@5.5.0):
     dependencies:
       '@babel/runtime': 7.29.13
       '@emotion/cache': 11.14.0
-      '@emotion/react': 11.14.0(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0)
+      '@emotion/react': 11.14.0(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0)
       '@floating-ui/dom': 1.8.0
-      '@types/react-transition-group': 4.4.12(@types/react@19.3.0)
+      '@types/react-transition-group': 4.4.12(@types/react@19.3.3)
       memoize-one: 6.0.0
       prop-types: 15.8.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
       react-transition-group: 4.4.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      use-isomorphic-layout-effect: 1.2.1(@types/react@19.3.0)(react@19.3.1)
+      use-isomorphic-layout-effect: 1.2.1(@types/react@19.3.3)(react@19.3.1)
     transitivePeerDependencies:
       - '@types/react'
       - supports-color
 
-  react-spring@10.0.4(@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)(three@0.187.0))(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react-konva@19.3.2(@types/react@19.3.0)(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0))(react-zdog@1.2.2)(react@19.3.1)(three@0.187.0)(zdog@1.1.3):
+  react-spring@10.0.4(@react-three/fiber@9.8.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)(three@0.187.0))(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react-konva@19.3.2(@types/react@19.3.3)(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0))(react-zdog@1.2.2)(react@19.3.1)(three@0.187.0)(zdog@1.1.3):
     dependencies:
       '@react-spring/core': 10.1.2(react@19.3.1)
-      '@react-spring/konva': 10.1.2(konva@10.9.1)(react-konva@19.3.2(@types/react@19.3.0)(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
-      '@react-spring/native': 10.1.2(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)
-      '@react-spring/three': 10.1.2(@react-three/fiber@9.8.2(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.0)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)(three@0.187.0))(react@19.3.1)(three@0.187.0)
+      '@react-spring/konva': 10.1.2(konva@10.9.1)(react-konva@19.3.2(@types/react@19.3.3)(konva@10.9.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(react@19.3.1)
+      '@react-spring/native': 10.1.2(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)
+      '@react-spring/three': 10.1.2(@react-three/fiber@9.8.2(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react-native@0.88.1(@babel/core@7.29.13(supports-color@5.5.0))(@types/react@19.3.3)(react@19.3.1)(supports-color@5.5.0))(react@19.3.1)(three@0.187.0))(react@19.3.1)(three@0.187.0)
       '@react-spring/web': 10.1.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@react-spring/zdog': 10.1.2(react-dom@19.3.1(react@19.3.1))(react-zdog@1.2.2)(react@19.3.1)(zdog@1.1.3)
       react: 19.3.1
@@ -17028,7 +17028,7 @@ snapshots:
   uncontrollable@7.2.1(react@19.3.1):
     dependencies:
       '@babel/runtime': 7.29.13
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
       invariant: 2.2.4
       react: 19.3.1
       react-lifecycles-compat: 3.0.4
@@ -17151,11 +17151,11 @@ snapshots:
 
   url-join@5.2.0: {}
 
-  use-isomorphic-layout-effect@1.2.1(@types/react@19.3.0)(react@19.3.1):
+  use-isomorphic-layout-effect@1.2.1(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       react: 19.3.1
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
   use-sync-external-store@1.7.0(react@19.3.1):
     dependencies:
@@ -17498,9 +17498,9 @@ snapshots:
 
   zod@4.6.7: {}
 
-  zustand@5.1.0(@types/react@19.3.0)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)):
+  zustand@5.1.0(@types/react@19.3.3)(react@19.3.1)(use-sync-external-store@1.7.0(react@19.3.1)):
     optionalDependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
       react: 19.3.1
       use-sync-external-store: 1.7.0(react@19.3.1)
 
